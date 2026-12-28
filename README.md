@@ -43,7 +43,7 @@ The extended definition adds 79 dogs withdrawn or inactivated at or after age ni
 - Late-life condition counts and weighted scores had relatively bell-shaped distributions. Activity level was concentrated around “Moderate,” limiting its potential as a target variable.
 
 
-  [EDA Readme summaryn](README_EDA.md)
+  [EDA Readme summary](README_EDA.md)
 
 ## Methodology
 
