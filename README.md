@@ -109,6 +109,8 @@ Accuracy alone might not be sufficient to evaluate models for this imbalanced da
 [1. Data preparation](v2%20capstone_project_part1_data_prep.ipynb) · [2. EDA](v2%20capstone_project_part2_EDA.ipynb) · [3. Activity harmonization](v2%20capstone_project_part3_activity_combined.ipynb) · [4. Activity clusters and index](v2%20capstone_project_part4_activity_clusters.ipynb) · [5. Modeling](v2%20capstone_project_part5_model.ipynb)
 
 **Data availability:** The underlying research datasets are not included in this repository to respect applicable data access and usage requirements. Researchers interested in reproducing the analysis may request access directly from Morris Animal Foundation.
+[Data Dictionary for Final Model Data](Data_Dictionary_Capstone.md)
+
 
 ## Dataset Citations
 
