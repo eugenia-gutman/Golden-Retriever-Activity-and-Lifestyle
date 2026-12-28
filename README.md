@@ -25,6 +25,10 @@ Understanding factors associated with longevity could inform future research and
 
 **Cohort and target variable:** One observation represents one dog. The cohort includes 3,007 dogs who enrolled before age four, did not have a recorded death before age four, and were born early enough to reach age ten by December 2024.
 
+![Survival Targets](images/targets_dist.png)
+
+
+
 | Target | Died | Survived | Unknown | Survival rate (known) |
 | --- | --- | --- | --- | --- |
 | no_reported_death_before_9 | 375 | 2632 | 0 | 87.5291% |
