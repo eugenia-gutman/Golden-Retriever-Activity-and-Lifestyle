@@ -42,7 +42,8 @@ The extended definition adds 79 dogs withdrawn or inactivated at or after age ni
 - Correlations between individual features and survival were weak. Age at spaying/neutering had the highest positive correlation (approximately 0.10), while sterilization before age four had the strongest negative correlation (approximately -0.10).
 - Late-life condition counts and weighted scores had relatively bell-shaped distributions. Activity level was concentrated around “Moderate,” limiting its potential as a target variable.
 
-EDA Readme summary
+
+  [EDA Readme summaryn](README_EDA.md)
 
 ## Methodology
 
