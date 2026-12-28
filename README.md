@@ -90,7 +90,7 @@ Logistic Regression was fine-tuned using GridSearchCV. The hyperparameter grid i
 
 The Decision Tree shows overfitting: 100% training accuracy did not generalize to the test data. Hyperparameter optimization improved Logistic Regression test accuracy by 0.48 percentage points, but the best model retained only first-degree features.
 
-Accuracy alone might be insufficient to evaluate models for this imbalanced dataset. Even the Decision Tree, which identified the most non-survivors, correctly classified only 13 of 78 (16.7% minority-class recall). No model is recommended for individual longevity prediction.
+Accuracy alone might not be sufficient to evaluate models for this imbalanced dataset. Even the Decision Tree, which identified the most non-survivors, correctly classified only 13 of 78 (16.7% minority-class recall). No model is recommended for individual longevity prediction.
 
 ## Future Research and Development
 
