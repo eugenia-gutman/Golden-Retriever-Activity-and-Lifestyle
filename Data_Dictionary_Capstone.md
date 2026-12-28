@@ -97,6 +97,6 @@
   </tbody>
 </table>
 
-**Activity-clustering and modeling notes:** Part 4 exports the six mean activity score columns, the Activity Index, and the age-four cluster label to `activity_clusters.csv` without the `early_` prefix. Part 5 adds the prefix to all eight columns when merging them into the model dataset. The intermediate predominant activity features for ages four and six (named `predom_..._age4` and `predom_..._age6`) are used in clustering exploration; they are not exported as separate predictors. The final model uses the age-four cluster assignment, not an age-six assignment.
+**Activity-clustering and modeling notes:** Part 4 python notebook exports the six mean activity score columns, the Activity Index, and the age-four cluster label to `activity_clusters.csv` without the `early_` prefix. Part 5 adds the prefix to all eight columns.
 
-**Part 5 preprocessing:** Spay/neuter ages at or below 0 months or above 48 months are set to missing, then missing ages are replaced by the maximum valid age in the model dataset. Sex, sterilization status, spay/neuter age, and activity-cluster assignment are treated as categorical and one-hot encoded; remaining predictors are numerical and standardized. Rows with remaining missing predictors or target values are dropped. The actual classification target is `survived_to_age_9_extended`.
+**Part 5 preprocessing:** Spay/neuter ages above 48 months are set to missing to avoid data leakage, then missing ages are replaced by the maximum valid age in the model dataset.
